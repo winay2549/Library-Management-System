@@ -1,0 +1,14 @@
+{
+  "name": "lms-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/prepare-vendor.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "sweetalert2": "^11.15.10"
+  }
+}
