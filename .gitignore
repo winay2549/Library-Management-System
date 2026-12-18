@@ -134,3 +134,57 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Private development tools and AI agent skills (local only)
+.agent/
+.agents/
+.codex/
+.antigravity/
+.gemini/
+.claude/
+.cursor/
+.freebuff/
+.cloud-attachments/
+/skills/
+/AGENTS.md
+
+# Internal project planning / prompts (not required to build)
+/PLAN.md
+/REQUIREMENTS.md
+/promt.md
+/promt.docx
+/promtt.docx
+/prompt.md
+/prompt.docx
+
+# Environment secrets; keep the shareable template
+.env
+.env.*
+!.env.example
+
+# Private keys, credentials and local configuration
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+secrets.json
+service-account*.json
+secrets/
+
+# Local database data, exports and backups (keep db/init.sh and SQL migrations)
+backups/
+dumps/
+*.sql.gz
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+dump.sql
+backup.sql
+*-dump.sql
+*-backup.sql
